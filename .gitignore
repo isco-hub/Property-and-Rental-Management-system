@@ -1,9 +1,43 @@
-node_modules/
-dist/
-.env
-.env.local
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# Django
+*.sqlite3
 *.log
+backend/.env
+backend/media/
+backend/staticfiles/
+
+# Flutter / Dart
 .dart_tool/
 build/
 .flutter-plugins
 .flutter-plugins-dependencies
+*.iml
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Node (if any tooling)
+node_modules/
+dist/
